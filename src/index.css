@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+:root {
+  --background: #F7F7F4;
+  --navy: #101828;
+  --accent-blue: #245BDB;
+  --secondary-text: #667085;
+  --surface: #FFFFFF;
+  --line: rgba(16, 24, 40, 0.10);
+  --blue: var(--accent-blue);
+  --muted: var(--secondary-text);
+
+  font-family: var(--font-inter), "Segoe UI", sans-serif;
+  color: var(--navy);
+  background: var(--background);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --blue: #86a8ff;
+  --muted: #9da3ab;
+  --line: rgba(255,255,255,.09);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; background: var(--background); color: var(--navy); }
+a { color: inherit; text-decoration: none; }
+button, input, textarea { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+::selection { background: #7898eb; color: #090a0c; }
